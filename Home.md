@@ -1,2 +1,2 @@
-# welcome to mehhovcki' Group Autoclaimer Wiki!
-main page is coming soon.
+# Introduction
+welcome! you've made to mehhovcki' group autoclaimer wiki page. here, you can find answers to common questions, tutorials, etc.
