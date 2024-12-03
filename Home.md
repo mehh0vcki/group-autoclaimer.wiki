@@ -1,2 +1,2 @@
-# mehhovcki group autoclaimer
-maybe something will happen soon..? interesting.. 🤔
+# welcome to mehhovcki' Group Autoclaimer Wiki!
+main page is coming soon.
